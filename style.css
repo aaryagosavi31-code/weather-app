@@ -1,0 +1,111 @@
+ body {
+    background-image: url("sunny-weather-blue-sky-and-white-clouds-clouds-against-blue-sky-background-free-photo.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 100vw;
+    height: 100vh;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5px;
+}
+
+.container {
+    width: 500px;
+    height: 300px;
+    background-color: rgba(255, 255, 255, 0.3);
+    border: 4px solid white;
+    border-radius: 50px;
+    
+    display: flex;
+    flex-direction: row;       
+    justify-content: space-between; 
+    align-items: center;        
+    
+    padding: 40px;
+    box-sizing: border-box; 
+}
+.nextdays {
+    width: 500px;
+    height: 90px;
+    background-color: rgb(255, 255, 255, 0.3);
+    border: 4px solid white;
+    margin: 50px auto;
+    justify-content: center;
+    align-items: center;
+}
+
+.city-input {
+    width: 200px;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid black;
+    font-size: 16px;
+}
+.get-weather-button{
+    padding: 10px 20px;
+    border-radius: 5px;
+    border: none;
+    background-color: green;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+.temp-value {
+    width: 100px;
+    height: 50px;
+    font-size: 50px;
+    font-weight: bold;
+    color: white;
+}
+.temp-description {
+    font-size: 20px;
+    color: white;
+}
+.humidity {
+    font-size: 20px;
+    color: white;
+}
+.aqi{
+    font-size: 20px;
+    color: white;
+}
+.sky{
+    font-size: 20px;
+    color: white;
+}
+.nextdays {
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-start;
+    font-size: 16px;
+     gap: 10px;    
+}
+.weatherimg1{
+    width: 50px;
+    height: 50px;
+}
+.right-container {
+    display: flex;
+    flex-direction: column;    
+    align-items: center;       
+    justify-content: center;   
+    color: white;             
+    font-size: 24px;        
+    gap: 20px;
+    font-weight: bold;
+}
+
+.weather-animation{
+    height: 200px;            
+    width: 120px;
+    border-radius: 15px;      
+    margin-bottom: 10px;
+}
+
+.nextdays img {
+    width: 50px;
+    height: 50px;
+}

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
+</head>
+<body>
+    <input class="city-input" type="text" placeholder="Enter city name">
+    <button class="get-weather-button">Get Weather</button>
+    <div class="container">
+      
+      
+      <div class="left-container">
+        <div class="temp">
+        <div class="temp-value">---</div>
+        </div>
+        <div class="temp-description">--</div>
+      <div class="aqi">AQI: --</div>
+      <div class="humidity">Humidity: --%</div>
+     <div class="sky">clear</div>
+      </div>  
+     <div class="right-container">
+      <div class="current-date"></div>  
+      <div class="right-container-image">
+      <img id="weather-animation" src="assets/default.svg" alt="Weather Status" style="width: 150px;">
+
+        </div>
+        <div class="citynamer">---</div>
+      </div>
+
+    </div>
+    <div class="nextdays">
+        <div class="day1info">
+         <div class="day1">Mon</div>
+          <img class="weatherimg1" src=""s alt="">
+           <div class="temp1">---</div>  
+        </div>
+          
+         <div class="days2info">
+           <div class="day2">Tue</div>
+           <img class="weatherimg2" src="" alt="">
+           <div class="temp2">---</div>
+         </div>
+         <div class="days3info">
+           <div class="day3">Wed</div>
+            <img class="weatherimg3" src="" alt="">
+           <div class="temp3">---</div>
+         </div>
+         <div class="days4info">
+          <div class="day4">Thu</div>  
+           <img class="weatherimg4" src="" alt="">
+           <div class="temp4">---</div>
+         </div>
+         <div class="days5info">
+           <div class="day5">Fri</div>
+           <img class="weatherimg5" src="" alt="">
+           <div class="temp5">---</div>
+         </div>
+       
+    </div>
+</body>
+<script src="config.js"></script>
+<script src="script.js"></script>
+</html>
